@@ -1,0 +1,22 @@
+.footer {
+  background-color: #e9e3d9;
+  padding: 40px 20px 60px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.btn {
+  width: 1296px;
+  height: 96px;
+  background-color: rgba(31, 34, 46, 1);
+  color: #fff;
+  padding: 30 48 30 48;
+  font-size: 16px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+
